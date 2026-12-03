@@ -1,6 +1,6 @@
 Galería de Pósteres
 
-XIII Foro Regional de Servicio Social y VII de Prácticas Profesionales
+XIII Foro Regional de Servicio Social y VIII de Prácticas Profesionales
 
 Región Centro Occidente – ANUIES 2026
 
